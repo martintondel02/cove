@@ -29,3 +29,8 @@ allowBuilds:
 # Consequence for contributors: a dependency pin must be at least a day old.
 # Prefer choosing the previous patch instead of adding an exclusion here.
 minimumReleaseAge: 1440
+
+# Force the deprecated @esbuild-kit loader (pulled in by drizzle-kit) onto the
+# patched esbuild already used by drizzle-kit and tsx.
+overrides:
+  "@esbuild-kit/core-utils>esbuild": "0.25.12"
